@@ -1,0 +1,21 @@
+{
+  "compiler": "1.0.0",
+  "credits": [
+    "Muhammad H. Ali (mali5820k)"
+  ],
+  "dependencies": [],
+  "license": "MIT",
+  "name": "gui",
+  "repository": "https://github.com/mali5820k/clyth-gui",
+  "resources": [
+    "examples/counter.clyth",
+    "examples/studio.clyth",
+    "README.md",
+    "tests/check.py",
+    "ExternalLicenses.json",
+    "ExternalLicenses.md",
+    "UPSTREAM_PROVENANCE.md",
+    "scripts/render-licenses.py"
+  ],
+  "version": "0.2.0"
+}

@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-gui",
+  "repositoryName": "clyth-gui",
+  "scope": "GUI event and command module. The window presenter is a separate native tool.",
+  "status": "experimental"
+}
